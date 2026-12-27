@@ -1,0 +1,9 @@
+# dsh-prism-bridge — agent-facing interface for GraphPad Prism artefacts.
+#
+# Registers fourteen Host tools for data access, native analysis and verified workbook writeback.
+# XML/binary parsing is isolated; native rendering uses the locally installed Prism.
+
+- insert:
+    - id: prism-bridge
+      name: '@westg123456/dsh-prism-bridge'
+      config: {}

@@ -1,0 +1,90 @@
+{
+  "name": "@westg123456/dsh-prism-bridge",
+  "version": "2.5.0",
+  "private": true,
+  "type": "module",
+  "description": "GraphPad Prism bridge for DeepSeek Harness on Windows. Native plots, Excel writeback and publication-ready figures.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib.js",
+    "binary.js",
+    "xml.js",
+    "io.js",
+    "runner.js",
+    "worker.js",
+    "native.js",
+    "plot.js",
+    "templates/",
+    "analysis-pages.js",
+    "graph-edit.js",
+    "prism-text.js",
+    "native-payload.js",
+    "native-lock.js",
+    "constraints.js",
+    "results.js",
+    "pcff.js",
+    "mapping.js",
+    "workbook-session.js",
+    "workbook-review.js",
+    "image-validation.js",
+    "workbook.js",
+    "ole-write.js",
+    "zip-patch.js",
+    "workbook-cells.js",
+    "helpers/",
+    "diagnostics.js",
+    "diagnostic-call.js",
+    "figure-diagnostics.js",
+    "vendor/",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "test.mjs",
+    "verify.mjs",
+    "tests/",
+    "publication.js",
+    "figure-style.js",
+    "publication.py",
+    "figure_stats.py",
+    "requirements.txt",
+    "examples/",
+    "assets/",
+    "setup-publication.py",
+    "THIRD_PARTY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "verify": "node verify.mjs",
+    "test": "node test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/westg123456/dsh-prism-bridge.git"
+  },
+  "homepage": "https://github.com/westg123456/dsh-prism-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/westg123456/dsh-prism-bridge/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "graphpad-prism",
+    "scientific-visualization",
+    "xlsx"
+  ],
+  "license": "UNLICENSED",
+  "author": "westg123456",
+  "engines": {
+    "node": ">=24"
+  }
+}
